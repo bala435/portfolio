@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balaji V, Frontend Developer</title>
+<meta name="claude:search" content="A frontend developer portfolio for Balaji V with a light and dark theme toggle. Visitors can read about skills, projects and education, and drag a slider to resize a sample layout. Clean editorial design with a teal accent.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fb;--card:#fff;--ink:#0e1a24;--soft:#506272;--acc:#08775a;--on:#fff;--line:#dce4eb;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1117;--card:#151d26;--ink:#eef3f8;--soft:#9fb0c0;--acc:#5ee0b5;--on:#06231a;--line:#263241;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1117;--card:#151d26;--ink:#eef3f8;--soft:#9fb0c0;--acc:#5ee0b5;--on:#06231a;--line:#263241;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:3}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:14px 0}
+nav strong{margin-right:auto;font-weight:800}
+nav a{color:var(--soft);text-decoration:none;font-weight:600}
+button{font:600 14px Manrope,sans-serif;background:none;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.hero{display:grid;gap:36px;padding-top:64px;padding-bottom:40px;align-items:center}
+h1{font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin-bottom:20px}
+p{color:var(--soft);max-width:58ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--acc)}
+.fill{background:var(--acc);color:var(--on)}
+.me{width:100%;max-width:300px;border-radius:24px;border:1px solid var(--line);box-shadow:14px 14px 0 var(--acc);justify-self:center}
+section{display:grid;gap:20px;padding:56px 0;border-top:1px solid var(--line)}
+section>*{min-width:0}
+h2{font-size:1.5rem;letter-spacing:-.02em}
+h3{font-size:1.35rem}
+@media(min-width:800px){.hero{grid-template-columns:1.6fr 1fr}section{grid-template-columns:220px 1fr}}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:18px}
+.proj a{display:inline-block;margin-top:14px;font-weight:600}
+ul{list-style:none;padding:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags li{border:1px solid var(--line);border-radius:8px;padding:5px 14px;font-size:15px;font-weight:600}
+input{width:100%;accent-color:var(--acc)}
+.frame{container-type:inline-size;margin-top:12px;max-width:100%}
+.demo{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);padding:14px;border-radius:14px}
+.demo div{border-radius:8px;background:var(--line);min-height:80px}
+.demo div:first-child{background:var(--acc)}
+@container (min-width:460px){.demo{grid-template-columns:1fr 2fr}}
+footer{border-top:1px solid var(--line);padding:28px 0}
+</style>
+</head>
+<body>
+<header><nav class="w"><strong>Balaji V</strong><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="t" type="button">Change theme</button></nav></header>
+<main class="w">
+<div class="hero">
+<div><h1>I build web interfaces that work on every screen.</h1>
+<p>I’m Balaji V, a frontend developer and B.Tech IT student. I focus on clear layouts, responsive design and simple interactions.</p>
+<div class="btns"><a class="btn fill" href="#work">See my work</a><a class="btn" href="mailto:balajisiva024@gmail.com">Email me</a></div></div>
+<img class="me" src="profile.jpg" alt="Balaji V">
+</div>
+<section id="work"><h2>Selected work</h2><div>
+<article class="proj"><h3>Expense tracker</h3><p>Track income and expenses, set a monthly budget, filter and search entries, and export to CSV.</p>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li></ul>
+<a href="https://github.com/bala435/expences-tracker" target="_blank" rel="noopener">View code on GitHub</a></article>
+<article class="proj"><h3>Portfolio website</h3><p>This site: responsive, with light and dark themes and keyboard-friendly navigation.</p>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article></div></section>
+<section id="skills"><h2>Skills</h2><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li></ul></section>
+<section><h2>Responsive demo</h2><div><label for="w">Drag to change the width: <b id="out">100%</b></label><input id="w" type="range" min="35" max="100" value="100"><div class="frame" id="f"><div class="demo"><div></div><div></div></div></div></div></section>
+<section><h2>Education</h2><div><h3>B.Tech Information Technology</h3><p>SSM College of Engineering, 2022–2026</p></div></section>
+<section id="contact"><h2>Contact</h2><div><h3>Have a role or project in mind?</h3><p><a href="mailto:balajisiva024@gmail.com">balajisiva024@gmail.com</a><br><a href="https://github.com/bala435" target="_blank" rel="noopener">github.com/bala435</a></p></div></section>
+</main>
+<footer><p class="w">Balaji V, Frontend Developer</p></footer>
+<script>
+const $=i=>document.getElementById(i),r=document.documentElement;
+$('t').onclick=()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'};
+$('w').oninput=e=>{$('f').style.width=e.target.value+'%';$('out').textContent=e.target.value+'%'};
+</script>
+</body>
+</html>
